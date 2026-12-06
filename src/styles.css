@@ -503,6 +503,8 @@ h3 {
   margin: 0 auto;
   color: var(--muted);
   line-height: 1.9;
+  max-height: 55vh;
+  overflow-y: auto;
 }
 
 .modal-close {
