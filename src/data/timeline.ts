@@ -15,7 +15,7 @@ export const timelineYears: TimelineYear[] = [
     year: 16,
     title: 'NEW NAMES',
     note: 'A name you really love, your major friend.',
-    friends: ['Lamaya', 'Doaa'],
+    friends: ['Lamya', 'Doaa'],
     featured: true,
   },
   {
